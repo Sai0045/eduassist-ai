@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduAssist AI — College Knowledge & Student Support Assistant</title>
+  <meta name="description" content="AI-powered knowledge assistant for college documents, academic FAQs, placement rules, and student guidelines.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+            <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>EduAssist AI</h1>
+          <p class="subtitle">Intelligent College Knowledge & Student Support Assistant</p>
+        </div>
+      </div>
+      
+      <div class="header-status">
+        <div id="status-badge" class="status-badge status-loading">
+          <span class="status-dot"></span>
+          <span id="status-text">Connecting...</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Layout -->
+    <div class="main-layout">
+      <!-- Left / Main Panel: Query & Conversation Area -->
+      <main class="chat-panel">
+        <!-- Quick Prompts Bar -->
+        <div class="quick-prompts-section">
+          <span class="quick-label">Suggested Questions:</span>
+          <div class="prompt-chips">
+            <button class="chip" data-query="What is the minimum attendance requirement to appear for exams?">Attendance Rules</button>
+            <button class="chip" data-query="Explain the One Student One Offer placement policy and dream offers.">Placement Policy</button>
+            <button class="chip" data-query="What items are strictly prohibited inside the examination hall?">Exam Prohibitions</button>
+            <button class="chip" data-query="What are the hostel curfew timings and library operating hours?">Hostel & Library</button>
+            <button class="chip" data-query="What documents are available?">List Documents</button>
+          </div>
+        </div>
+
+        <!-- Conversation Output Area -->
+        <div id="response-container" class="response-container">
+          <div class="welcome-card" id="welcome-card">
+            <div class="welcome-icon">🎓</div>
+            <h2>Welcome to EduAssist AI</h2>
+            <p>Ask natural-language questions about college policies, academic guidelines, exams, and campus welfare. Answers are strictly grounded in verified institutional documents.</p>
+            <div class="disclaimer-banner">
+              <strong>Notice:</strong> All sample documents are synthetic demonstration manuals created for testing EduAssist AI.
+            </div>
+          </div>
+
+          <!-- Dynamic Query Result Card -->
+          <div id="result-wrapper" class="result-wrapper hidden">
+            <div class="query-bubble">
+              <span class="user-label">Student Question</span>
+              <p id="displayed-query" class="query-text"></p>
+            </div>
+
+            <div class="answer-card">
+              <div class="answer-header">
+                <div class="answer-meta">
+                  <span class="assistant-tag">EduAssist Response</span>
+                  <span id="tool-tag" class="meta-tag">Tool: search_knowledge_base</span>
+                  <span id="latency-tag" class="meta-tag">120ms</span>
+                  <span id="provider-tag" class="meta-tag provider-tag">Gemini Flash</span>
+                </div>
+              </div>
+
+              <div id="answer-content" class="answer-content"></div>
+
+              <!-- Sources List -->
+              <div id="sources-section" class="sources-section hidden">
+                <h4>Verified Source Documents</h4>
+                <div id="sources-chips" class="sources-chips"></div>
+              </div>
+
+              <!-- Retrieved Chunks Inspector -->
+              <div id="chunks-accordion" class="chunks-accordion hidden">
+                <button id="toggle-chunks-btn" class="accordion-toggle">
+                  <span>View Retrieved Chunks (<span id="chunk-count-badge">0</span>)</span>
+                  <span class="chevron">▼</span>
+                </button>
+                <div id="chunks-list" class="chunks-list hidden"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="input-container">
+          <form id="query-form" class="query-form">
+            <div class="input-wrapper">
+              <textarea 
+                id="query-input" 
+                placeholder="Ask any question about courses, attendance, exams, placements, hostel..." 
+                rows="2"
+                required
+              ></textarea>
+              <div class="input-actions">
+                <span class="input-hint">Press <kbd>Ctrl</kbd> + <kbd>Enter</kbd> to submit</span>
+                <button type="submit" id="submit-btn" class="btn-primary">
+                  <span class="btn-text">Ask Assistant</span>
+                  <div class="spinner hidden" id="submit-spinner"></div>
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </main>
+
+      <!-- Right Panel: Knowledge Base Document Catalog -->
+      <aside class="sidebar-panel">
+        <div class="sidebar-header">
+          <h3>Knowledge Base</h3>
+          <button id="refresh-docs-btn" class="btn-secondary btn-icon" title="Refresh Documents">
+            🔄
+          </button>
+        </div>
+
+        <div class="docs-summary-bar">
+          <div class="stat-box">
+            <span class="stat-num" id="stat-doc-count">0</span>
+            <span class="stat-desc">Documents</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num" id="stat-chunk-count">0</span>
+            <span class="stat-desc">Chunks</span>
+          </div>
+        </div>
+
+        <div class="documents-list-container">
+          <h4>Loaded Manuals & Policies</h4>
+          <div id="documents-list" class="documents-list">
+            <div class="doc-item skeleton"></div>
+            <div class="doc-item skeleton"></div>
+            <div class="doc-item skeleton"></div>
+          </div>
+        </div>
+
+        <div class="sidebar-footer">
+          <button id="reindex-btn" class="btn-outline full-width">
+            ⚡ Ingest / Re-index Samples
+          </button>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

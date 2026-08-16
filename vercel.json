@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "name": "eduassist-ai-frontend",
+  "cleanUrls": true,
+  "outputDirectory": "frontend",
+  "routes": [
+    {
+      "src": "/static/(.*)",
+      "dest": "/$1"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/$1"
+    }
+  ]
+}

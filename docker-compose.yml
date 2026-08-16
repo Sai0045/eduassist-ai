@@ -1,0 +1,31 @@
+version: '3.8'
+
+services:
+  eduassist-ai:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: eduassist-ai:latest
+    container_name: eduassist-service
+    ports:
+      - "8000:8000"
+    environment:
+      - APP_ENV=production
+      - LOG_LEVEL=INFO
+      - EMBEDDING_MODEL_NAME=all-MiniLM-L6-v2
+      - LLM_PROVIDER=gemini
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - GEMINI_MODEL=gemini-1.5-flash
+      - CHUNK_SIZE=500
+      - CHUNK_OVERLAP=100
+      - TOP_K=4
+      - SIMILARITY_THRESHOLD=0.35
+    volumes:
+      - ./data/index:/app/data/index
+      - ./data/sample_documents:/app/data/sample_documents
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

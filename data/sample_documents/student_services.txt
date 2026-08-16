@@ -1,0 +1,26 @@
+================================================================================
+NOTICE: These are synthetic demonstration documents and are not official institutional policies.
+Created for EduAssist AI Demonstration.
+================================================================================
+
+CAMPUS STUDENT SERVICES & WELFARE DIRECTORY
+
+1. CENTRAL LIBRARY SERVICES
+- Operating Hours: Monday to Friday: 08:00 AM - 10:00 PM; Weekends & Public Holidays: 09:00 AM - 05:00 PM.
+- Book Borrowing Quota: Undergraduate students may borrow up to 4 books for a period of 14 calendar days. Postgraduate students may borrow up to 6 books for 21 days.
+- Overdue Fine: A fine of 5 INR per day per book is levied for overdue returns.
+- Digital Library: Access to IEEE Xplore, ACM Digital Library, and SpringerLink is available on campus Wi-Fi and through the Remote Access VPN portal.
+
+2. HEALTH AND WELLNESS CENTRE
+- 24/7 emergency medical assistance and ambulance facility available at Health Centre, Ground Floor, Block C.
+- Resident medical officer available Monday to Saturday: 09:00 AM - 06:00 PM.
+- Free mental wellness and counseling sessions available by appointment via health.support@campus.edu or extension 4040.
+
+3. HOSTEL AND RESIDENTIAL AMENITIES
+- Curfew Timings: Campus gates close at 09:30 PM for all hostel residents on weekdays and 10:30 PM on Saturdays and Sundays.
+- Late Night Gate Pass: Students requiring late entry for verified academic projects must obtain an approved digital night pass from their Hostel Warden before 06:00 PM.
+- Laundry: Automated coin and app-operated washing machines located in the basement of each residential hall.
+
+4. SCHOLARSHIP AND FINANCIAL AID
+- Merit Scholarship: 50% tuition fee waiver for students ranking in the top 3% of their respective engineering departments.
+- Need-Based Financial Assistance: Up to 75% fee waiver for students with annual family income below 3.0 Lakhs INR upon verification of income certificates by the Financial Aid Committee. Applications open annually in August.

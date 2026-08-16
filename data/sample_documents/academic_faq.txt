@@ -1,0 +1,41 @@
+================================================================================
+NOTICE: These are synthetic demonstration documents and are not official institutional policies.
+Created for EduAssist AI Demonstration.
+================================================================================
+
+ACADEMIC FREQUENTLY ASKED QUESTIONS (ACADEMIC FAQ)
+
+1. COURSE REGISTRATION AND CREDIT LOAD
+Q: What is the minimum and maximum credit limit allowed per semester?
+A: Regular full-time undergraduate students must register for a minimum of 16 credits and a maximum of 26 credits per semester. With prior written approval from the Department Head and Academic Dean, students with a CGPA above 8.5 may register for up to 28 credits to pursue honor tracks or minor specializations.
+
+Q: What is the deadline for adding or dropping a course?
+A: Students may add or drop elective courses within the first 10 business days of the semester (known as the Course Add/Drop Window). Core mandatory courses cannot be dropped without formal Dean approval and valid medical documentation.
+
+2. ATTENDANCE REQUIREMENTS
+Q: What is the minimum attendance requirement to appear for end-semester examinations?
+A: A minimum of 75% attendance is strictly mandatory across all lecture and laboratory sessions for each registered course. Students with attendance between 65% and 74% due to verified medical emergencies or official university representation may submit an attendance condonation request along with valid certificates to the Office of Academic Affairs before Week 14. Students below 65% attendance will receive an 'F' grade (Attendance Shortage) and must repeat the course.
+
+3. GRADING AND ACADEMIC STANDING
+Q: How is the Cumulative Grade Point Average (CGPA) calculated?
+A: CGPA is calculated on a 10-point scale. Letter grades and their corresponding grade points are:
+- O (Outstanding): 10 grade points (Marks: 90-100%)
+- A+ (Excellent): 9 grade points (Marks: 80-89%)
+- A (Very Good): 8 grade points (Marks: 70-79%)
+- B+ (Good): 7 grade points (Marks: 60-69%)
+- B (Above Average): 6 grade points (Marks: 55-59%)
+- C (Pass): 5 grade points (Marks: 50-54%)
+- F (Fail / Incomplete): 0 grade points (Marks: Below 50%)
+
+Q: What is the criteria for Academic Probation and Dean's List?
+A: Students maintaining a Semester Grade Point Average (SGPA) of 9.0 and above without any active backlogs are placed on the Dean's Honour List. Conversely, if a student's CGPA drops below 5.0 in any semester, they are placed on Academic Probation and assigned a mandatory faculty mentor.
+
+4. DEGREE REQUIREMENTS & SPECIALIZATIONS
+Q: How many credits are required to graduate with a Bachelor of Technology degree?
+A: To earn a B.Tech degree, a student must accumulate a total of 160 academic credits comprising:
+- Basic Sciences and Mathematics: 24 credits
+- Engineering Sciences: 20 credits
+- Core Program Disciplines: 64 credits
+- Professional & Open Electives: 28 credits
+- Internship & Final Capstone Project: 14 credits
+- Humanities, Social Sciences, and Management: 10 credits
