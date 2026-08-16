@@ -37,7 +37,7 @@ EduAssist AI is an end-to-end, production-grade Retrieval-Augmented Generation (
 18. [Known Limitations](#18-known-limitations)
 19. [Future Improvements](#19-future-improvements)
 20. [Security & Privacy Notes](#20-security--privacy-notes)
-21. [Milestone Documentation Index](#21-milestone-documentation-index)
+21. [Architecture & Technical Documentation](#21-architecture--technical-documentation)
 
 ---
 
@@ -483,20 +483,20 @@ Refer to [`screenshots/README.md`](screenshots/README.md) for complete visual ca
 
 ---
 
-## 21. Milestone Documentation Index
-
-- [Milestone 01: Problem Statement & Solution](docs/MILESTONE_01_PROBLEM.md)
-- [Milestone 02: Data Strategy & Synthetic Corpus](docs/MILESTONE_02_DATA_STRATEGY.md)
-- [Milestone 03: Document Ingestion Pipeline](docs/MILESTONE_03_DATA_PIPELINE.md)
-- [Milestone 04: Corpus Analysis & ML Justification](docs/MILESTONE_04_AI_ML_ANALYSIS.md)
-- [Milestone 05: LLM Intelligence & Guardrails](docs/MILESTONE_05_INTELLIGENCE.md)
-- [Milestone 06: Vector Retrieval & RAG](docs/MILESTONE_06_RAG.md)
-- [Milestone 07: Controlled Agent & Tools](docs/MILESTONE_07_AGENT.md)
-- [Milestone 08: REST API & Frontend Application](docs/MILESTONE_08_APPLICATION_API.md)
-- [Milestone 09: Deployment & Docker](docs/MILESTONE_09_DEPLOYMENT.md)
-- [Milestone 10: Testing & Verification](docs/MILESTONE_10_TESTING.md)
-- [Technical Defense & 20+ Interview Q&A](docs/TECHNICAL_DEFENSE.md)
-- [Architecture Decision Log](DECISION_LOG.md)
-- [Debugging Report](DEBUGGING_REPORT.md)
-- [AI Usage Disclosure](AI_USAGE.md)
-- [Final Completion Checklist](FINAL_CHECKLIST.md)
+## 21. Architecture & Technical Documentation
+ 
+- [Problem Discovery & System Objectives](docs/MILESTONE_01_PROBLEM.md)
+- [Knowledge Strategy & Corpus Design](docs/MILESTONE_02_DATA_STRATEGY.md)
+- [Document Ingestion Pipeline](docs/MILESTONE_03_DATA_PIPELINE.md)
+- [Corpus Text Profiling & AI/ML Fundamentals](docs/MILESTONE_04_AI_ML_ANALYSIS.md)
+- [LLM Intelligence Layer & Guardrails](docs/MILESTONE_05_INTELLIGENCE.md)
+- [Vector Retrieval & RAG System](docs/MILESTONE_06_RAG.md)
+- [Controlled Agent & Tool Framework](docs/MILESTONE_07_AGENT.md)
+- [REST API & Web Application Interface](docs/MILESTONE_08_APPLICATION_API.md)
+- [Deployment, Containerization & Infrastructure](docs/MILESTONE_09_DEPLOYMENT.md)
+- [Testing & Quality Assurance](docs/MILESTONE_10_TESTING.md)
+- [Technical Defense & Deep Concept Explanations](docs/TECHNICAL_DEFENSE.md)
+- [Architecture Decision Log (ADRs)](DECISION_LOG.md)
+- [Engineering & Debugging Log](DEBUGGING_REPORT.md)
+- [AI Assistance Disclosure](AI_USAGE.md)
+- [Project Verification Matrix](FINAL_CHECKLIST.md)
